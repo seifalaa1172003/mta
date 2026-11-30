@@ -1,6 +1,15 @@
 Project Drive Link
 https://drive.google.com/drive/folders/121kMxMPmwHwhiFNhdblt-DhoSjTZ99fy?usp=sharing
 
+Team members 
+Seif Elden Alaa Abdel Hakim
+Abdelrahman Magdy
+Shahd Shabaan Ismail
+Fatma Al Zahraa
+Mohammed Ayed
+
+Instructor
+Mohamed Ahmed
 
 # 🚇 NYC MTA Daily Ridership & Transit Recovery Analytics
 
@@ -44,12 +53,7 @@ The Power BI report (`.pbix`) consists of **7 interactive pages** built at `1920
 6. **Bridges and Tunnels Info (Drillthrough Page):** Dedicated drillthrough view comparing pre-pandemic vs. current toll volumes, percentage share pie charts, and day-of-week traffic patterns.
 7. **Top-Bottom Transport (Custom Tooltip):** Dynamic hover tooltip card surfacing the highest- and lowest-performing transit modes for any filtered slice.
 
-> 💡 *Tip: Export screenshots of your dashboard pages into an `/assets` folder and link them below to showcase the visuals directly on GitHub.*
-> ```markdown
-> ![Executive Dashboard](assets/executive-dashboard.png)
-> ```
 
----
 
 ## 🧱 Data Model & Technical Implementation
 
@@ -66,6 +70,22 @@ The Power BI report (`.pbix`) consists of **7 interactive pages** built at `1920
 3. **Hybrid Fare Modernization:** Introduce flexible 3-day or multi-day commuter bundles alongside off-peak fare incentives on Mondays, Fridays, and weekends to balance network load.
 
 ---
+## 📈 Key Performance Indicators (KPIs)
+
+All visuals and executive scorecards are powered by explicit DAX measures tracking current ridership volume, pre-pandemic baselines, recovery percentages, and dynamic mode rankings:
+
+| KPI Category | KPI / DAX Measure | Description & Analytical Purpose | Benchmark / Output |
+| :--- | :--- | :--- | :---: |
+| **Network Totals** | **Total Estimated Ridership** | Cumulative post-pandemic passenger and vehicle volume across all 7 MTA modes | Dynamic (by filter) |
+| **Network Totals** | **Total Network Recovery (%)** | Ratio of `Total Estimated Ridership` to `Total Rides Pre-Pandemic` across the entire MTA network | System-wide % |
+| **Mode Recovery** | **Bridges and Tunnels Recovery** | Vehicular toll crossing volume vs. pre-pandemic baseline | **~100%** |
+| **Mode Recovery** | **Access-A-Ride Recovery** | ADA door-to-door paratransit trips vs. pre-pandemic baseline | **90% – 95%** |
+| **Mode Recovery** | **Buses Recovery** | MTA local/express bus ridership vs. pre-pandemic baseline | **70% – 75%** |
+| **Mode Recovery** | **Subway Recovery** | NYC Subway ridership vs. pre-pandemic baseline | **65% – 70%** |
+| **Mode Recovery** | **LIRR & Metro-North Recovery** | Commuter rail ridership vs. pre-pandemic baselines | **60% – 65%** |
+| **Mode Recovery** | **Staten Island Railway Recovery** | SIR rail ridership vs. pre-pandemic baseline | Tracked in Model |
+| **Baseline Comparison** | **Current vs. Pre-Pandemic Volume** | Mode-level total ridership compared against historical pre-2020 baselines (`Subways`, `Buses`, `LIRR`, `Metro-North`, `Access-A-Ride`, `SIR`, `Bridges & Tunnels`) | Volume Delta |
+| **Dynamic Ranking** | **Top & Bottom Transportation** | Hover-tooltip KPIs identifying the highest- and lowest-volume transit modes for any selected Year, Month, or Day | Mode Name |
 
 ## 📁 Repository Structure
 
